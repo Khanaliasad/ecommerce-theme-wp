@@ -1,6 +1,0 @@
-# HTTrack Website Copier Cookie File
-# This file format is compatible with Netscape cookies
-wordpress.themehour.net	TRUE	/pizzan/	FALSE	1999999999	woocommerce_items_in_cart	1
-wordpress.themehour.net	TRUE	/pizzan/	FALSE	1999999999	wp_woocommerce_session_b28a9fe7e836fe3012cbe16423dedc84	t_23a73ac2387c1a23b9a84e9a1055d7%7C1758538990%7C1758452590%7C%24generic%247aNepD8VApxwciCmPYIUtvSCyi8FB5WVstKAtpYh
-wordpress.themehour.net	TRUE	/pizzan/	FALSE	1999999999	woocommerce_cart_hash	c967af77678134832d54186dc52ccd35
-
